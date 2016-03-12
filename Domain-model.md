@@ -1,7 +1,7 @@
 En majuscule : les entités.
 En majuscule entourré par des crochets [] : les composants.
 
-ORGANISATION :
+# ORGANISATION :
     nom
     adresse
     TYPE (université, bibliothèque, associations, école de formation professionnelle)
