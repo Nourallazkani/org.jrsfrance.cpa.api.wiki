@@ -8,7 +8,7 @@ En majuscule entourré par des crochets [] : les composants.
     telephone,
     mail
 
-**************************** Pour les universités ****************************
+## les universités
 
 Les universités (organisations dont le type est 'université') proposent des ENSEIGNEMENTS. Champs :
 
@@ -32,7 +32,7 @@ Il y a aussi des écoles de formation professionnels. Elles dispensent des ensei
     Une formation pre-professionnelle est définie par :
         lien d'information.
 
-**************************** Bibliothèques ****************************
+##  Bibliothèques
 
 Les bibliothèques (organisations dont le type est 'bibliothèque') organisent des SESSIONS DE CONVERSATION. Ces SESSIONS DE CONVERSATION sont des EVENEMENTS.
 
@@ -47,7 +47,7 @@ Champs spécifiques à une SESSION DE CONVERSATION :
     NIVEAU prérequis
     NIVEAU du cours
 
-**************************** Association ****************************
+## Association
 
 Les associations (organisations dont le type est 'associations') organisent des COURS. Ceux-ci s'inscrivent dans des CURSUS.
 
@@ -74,7 +74,7 @@ Pour chaque COURS du CURSUS auquel le réfugié est inscrit, il s'agira de savoi
 
 
 
-Bibliothèque  (est une organisation) :
+## Bibliothèques
     méthode de langue : oui* ou nom.
     présentation de l'utilisation des méthodes : toujours* ou à un moment précis dans la semaine
     présentation de l'utilisation des méthodes ouverte au visite de groupe : oui* ou non
